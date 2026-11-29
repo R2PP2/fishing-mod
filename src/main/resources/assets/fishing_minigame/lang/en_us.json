@@ -1,0 +1,6 @@
+{
+  "screen.fishing_minigame.title": "Fishing",
+  "screen.fishing_minigame.hint": "Click or press Space when the marker is in the green zone!",
+  "screen.fishing_minigame.progress": "Catch: %s/%s   Misses: %s/%s",
+  "message.fishing_minigame.escaped": "The fish got away!"
+}

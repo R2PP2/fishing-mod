@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "fishing_minigame",
+  "version": "${version}",
+  "name": "Fishing Minigame",
+  "description": "Улучшенная рыбалка: когда клюёт — нужно выиграть мини-игру с кликами. Минимум вмешательства в ваниль, совместим с другими модами.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.fishingminigame.FishingMinigame"],
+    "client": ["com.example.fishingminigame.client.FishingMinigameClient"]
+  },
+  "mixins": ["fishing_minigame.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

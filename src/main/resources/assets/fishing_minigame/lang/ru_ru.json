@@ -1,0 +1,6 @@
+{
+  "screen.fishing_minigame.title": "Рыбалка",
+  "screen.fishing_minigame.hint": "Кликай или жми пробел, когда маркер в зелёной зоне!",
+  "screen.fishing_minigame.progress": "Подсечка: %s/%s   Промахи: %s/%s",
+  "message.fishing_minigame.escaped": "Рыба сорвалась!"
+}
